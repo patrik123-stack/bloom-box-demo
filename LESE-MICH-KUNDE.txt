@@ -1,0 +1,33 @@
+Bloom Box – Demo-Website (statische HTML-Seiten)
+==================================================
+
+SO ÖFFNET DER KUNDE DIE SEITE
+-----------------------------
+1. Alle Dateien in EINEN Ordner entpacken (nichts löschen oder einzeln verschieben).
+2. Doppelklick auf die Datei:  index.html
+   → Die Website öffnet sich im Browser (Chrome, Edge, Firefox).
+
+NAVIGATION
+----------
+Oben im Menü: Angebot, Anlässe, Über uns, Kontakt, Anfahrt – jeder Punkt ist eine eigene Seite.
+
+HINWEIS
+-------
+• Telefon und E-Mail in der Demo sind Platzhalter – bitte durch echte Daten ersetzen.
+• Das Kontaktformular sendet keine E-Mails (reine Demo).
+
+PDF DER GESAMTEN SEITE ERSTELLEN
+--------------------------------
+Option A – Doppelklick auf:  PDF-erstellen.bat
+  (nutzt Microsoft Edge im Hintergrund → Datei Bloom-Box-Website.pdf im gleichen Ordner)
+
+Option B – Im Browser die Datei  drucken.html  öffnen, dann Strg+P (Drucken),
+  Drucker „Microsoft Print to PDF“ oder „Als PDF speichern“ wählen.
+
+ZIP-DATEI ERSTELLEN (für dich)
+------------------------------
+Doppelklick auf:  ZIP-fuer-Kunde-erstellen.bat
+→ Im gleichen Ordner entsteht:  bloom-box-website.zip
+Diese ZIP-Datei kannst du per E-Mail oder WeTransfer an den Kunden schicken.
+
+Alternativ in Windows: Ordner markieren → Rechtsklick → „Senden an“ → „ZIP-komprimierter Ordner“.

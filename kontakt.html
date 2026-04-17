@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bloom Box – Kontakt, Öffnungszeiten und Nachricht." />
+  <title>Kontakt – Bloom Box Berlin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Bloom Box</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="angebot.html">Angebot</a></li>
+          <li><a href="anlaesse.html">Anlässe</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+          <li><a href="anfahrt.html">Anfahrt</a></li>
+        </ul>
+      </nav>
+      <a href="tel:+493012345678" class="header-cta">Anrufen</a>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="section section-contact section--page">
+      <div class="container contact-grid">
+        <div>
+          <h1>Besuchen Sie uns</h1>
+          <p class="contact-intro">Öffnungszeiten und Adresse – wir freuen uns auf Ihren Besuch.</p>
+          <address class="address">
+            <strong>Bloom Box</strong><br />
+            Falkenseer Chaussee 172<br />
+            13589 Berlin<br /><br />
+            <a href="tel:+493012345678">+49 30 123 456 78</a> <span class="demo-tag">(Demo)</span><br />
+            <a href="mailto:hallo@bloombox-demo.de">hallo@bloombox-demo.de</a> <span class="demo-tag">(Demo)</span>
+          </address>
+          <p class="social-inline">
+            Instagram:
+            <a href="https://www.instagram.com/bloombox.berlin/" target="_blank" rel="noopener noreferrer">@bloombox.berlin</a>
+          </p>
+          <h2 class="hours-heading">Öffnungszeiten</h2>
+          <dl class="hours">
+            <div><dt>Mo–Fr</dt><dd>9:00–18:00</dd></div>
+            <div><dt>Samstag</dt><dd>9:00–16:00</dd></div>
+            <div><dt>Sonntag</dt><dd>10:00–15:00</dd></div>
+          </dl>
+          <p class="page-inline-link"><a href="anfahrt.html">Zur Anfahrt &amp; Karte →</a></p>
+        </div>
+        <form class="contact-form" action="#" method="post">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" />
+
+          <label for="email">E-Mail</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+
+          <label for="message">Nachricht</label>
+          <textarea id="message" name="message" rows="4" required placeholder="z. B. Strauß, Lieferung, Rückrufwunsch"></textarea>
+
+          <button type="submit" class="btn btn-primary btn-block">Anfrage senden</button>
+          <p class="form-hint">Demo-Formular – verbindet noch kein Backend.</p>
+        </form>
+      </div>
+      <div class="container">
+        <p class="page-nav-next"><a href="anfahrt.html" class="btn btn-ghost">Weiter zur Anfahrt</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">Bloom Box</p>
+      <p class="footer-copy">© 2026 Bloom Box · Demo-Website · Berlin</p>
+      <a href="index.html" class="footer-top">Start</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+/* Druck & PDF-Export für drucken.html */
+
+.print-document .nav-toggle,
+.print-document .header-cta,
+.print-document .nav {
+  display: none !important;
+}
+
+.print-header-simple .header-inner {
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: auto;
+  padding-block: 1rem;
+}
+
+.print-meta {
+  margin: 0.25rem 0 0;
+  font-size: 0.85rem;
+  color: var(--color-ink-muted);
+}
+
+.print-section {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.print-break {
+  page-break-before: always;
+  break-before: page;
+}
+
+.contact-form--static {
+  pointer-events: none;
+}
+
+.form-static-label {
+  margin: 0 0 0.5rem;
+}
+
+.form-static-hint {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--color-ink-muted);
+}
+
+.map-url-print {
+  font-size: 0.85rem;
+  word-break: break-all;
+  margin: 0 0 1rem;
+  color: var(--color-ink-muted);
+}
+
+@media print {
+  .hero--home {
+    min-height: auto;
+    padding: 2rem 1.25rem;
+  }
+
+  .print-document {
+    background: #fff !important;
+  }
+
+  .site-header {
+    position: static !important;
+    background: #fff !important;
+    border-bottom: 1px solid #ccc !important;
+  }
+
+  .hero-bg {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .print-break {
+    page-break-before: always;
+  }
+
+  .map-frame {
+    break-inside: avoid;
+    min-height: 240px;
+  }
+
+  .card {
+    break-inside: avoid;
+  }
+
+  .site-footer {
+    break-inside: avoid;
+  }
+}

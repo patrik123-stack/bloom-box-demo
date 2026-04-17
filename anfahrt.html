@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bloom Box – Anfahrt Falkenseer Chaussee 172, Berlin." />
+  <title>Anfahrt – Bloom Box Berlin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Bloom Box</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="angebot.html">Angebot</a></li>
+          <li><a href="anlaesse.html">Anlässe</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="anfahrt.html" aria-current="page">Anfahrt</a></li>
+        </ul>
+      </nav>
+      <a href="tel:+493012345678" class="header-cta">Anrufen</a>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="section section-contact section--page">
+      <div class="container map-section map-section--standalone">
+        <h1 class="map-title">Anfahrt</h1>
+        <p class="map-lead">
+          <strong>Bloom Box</strong> · Falkenseer Chaussee 172, 13589 Berlin
+        </p>
+        <p class="page-inline-link"><a href="kontakt.html">← Öffnungszeiten &amp; Kontakt</a></p>
+        <div class="map-frame">
+          <iframe
+            title="Google Maps: Bloom Box, Falkenseer Chaussee 172, Berlin"
+            src="https://www.google.com/maps?q=Falkenseer+Chaussee+172,+13589+Berlin,+Deutschland&amp;hl=de&amp;z=16&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <p class="map-external">
+          <a
+            href="https://www.google.com/maps/search/?api=1&amp;query=Falkenseer+Chaussee+172,+13589+Berlin"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Größere Karte in Google Maps öffnen</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">Bloom Box</p>
+      <p class="footer-copy">© 2026 Bloom Box · Demo-Website · Berlin</p>
+      <a href="index.html" class="footer-top">Start</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

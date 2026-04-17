@@ -1,0 +1,39 @@
+Repository: https://github.com/patrik123-stack/bloom-box-demo
+
+GitHub Pages URL (nach erfolgreichem Push + Aktivieren von Pages):
+  https://patrik123-stack.github.io/bloom-box-demo/
+
+-------------------------------------------------------------------------------
+VARIANTE 1 – Einmalig per Skript (PowerShell in DIESEM Ordner öffnen)
+-------------------------------------------------------------------------------
+1. Git installieren (falls noch nicht): https://git-scm.com/download/win
+
+2. PowerShell hier öffnen:
+   - In den Ordner "blumenladen-website" wechseln (Explorer: Adresszeile anklicken, "powershell" eintippen, Enter)
+
+3. Diese Befehle nacheinander (Anmeldung bei GitHub kann ein Browserfenster öffnen):
+
+   git init
+   git add .
+   git commit -m "Bloom Box Website"
+   git branch -M main
+   git remote add origin https://github.com/patrik123-stack/bloom-box-demo.git
+
+   Falls Git meldet "remote origin already exists":
+   git remote set-url origin https://github.com/patrik123-stack/bloom-box-demo.git
+
+   Falls auf GitHub schon eine README liegt:
+   git pull origin main --allow-unrelated-histories
+   (Konflikte in README beheben oder deren Inhalt behalten, dann erneut commit)
+
+   git push -u origin main
+
+4. Auf github.com → Repository → Settings → Pages → Branch "main", Folder "/ (root)" speichern.
+   Nach 1–2 Minuten: https://patrik123-stack.github.io/bloom-box-demo/
+
+-------------------------------------------------------------------------------
+VARIANTE 2 – Nur Browser (ohne Git auf dem PC)
+-------------------------------------------------------------------------------
+Auf https://github.com/patrik123-stack/bloom-box-demo → Add file → Upload files
+Alle Dateien aus diesem Ordner hochladen (nicht den Ordner selbst, sondern die Dateien).
+Commit. Dann Settings → Pages wie oben.
